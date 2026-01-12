@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Complet - Restaurant BOG Yopougon</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            color: #222;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .menu-container {
+            background-color: white;
+            width: 100%;
+            max-width: 900px;
+            padding: 40px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.15);
+            border-radius: 10px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            border-bottom: 4px double #333;
+            padding-bottom: 20px;
+        }
+
+        .logo-main {
+            font-weight: 900;
+            font-size: 38px;
+            text-transform: uppercase;
+            letter-spacing: 6px;
+            margin: 0;
+        }
+
+        .location-tag {
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 5px;
+            letter-spacing: 3px;
+            color: #555;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 26px;
+            border-bottom: 2px solid #333;
+            margin-bottom: 10px;
+            padding-bottom: 8px;
+            font-weight: bold;
+            text-transform: uppercase;
+            background-color: #f9f9f9;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-style: italic;
+            font-size: 15px;
+            margin-bottom: 30px;
+            color: #777;
+        }
+
+        .item-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .menu-item {
+            margin-bottom: 20px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            font-weight: 700;
+            font-size: 17px;
+        }
+
+        .dots-separator {
+            flex-grow: 1;
+            border-bottom: 1px dotted #aaa;
+            margin: 0 12px;
+            position: relative;
+            top: -5px;
+        }
+
+        .item-description {
+            font-size: 13.5px;
+            color: #666;
+            font-style: italic;
+            margin-top: 4px;
+            line-height: 1.5;
+            padding-left: 2px;
+        }
+
+        /* Styles pour les prix */
+        .price-standard {
+            white-space: nowrap;
+        }
+
+        .price-highlight {
+            background-color: #be1e2d;
+            color: white;
+            padding: 3px 12px;
+            border-radius: 3px;
+            white-space: nowrap;
+        }
+
+        .pizza-header {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 12px;
+        }
+
+        .pizza-size-label {
+            background-color: #be1e2d;
+            color: white;
+            padding: 3px 10px;
+            margin-left: 8px;
+            font-size: 11px;
+            font-weight: bold;
+            border-radius: 2px;
+        }
+
+        .extra-info {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            margin-top: 5px;
+            color: #444;
+            font-weight: 600;
+        }
+
+        .uppercase { text-transform: uppercase; }
+
+        @media (max-width: 600px) {
+            .menu-container { padding: 20px; }
+            .item-header { font-size: 15px; }
+            .section-title { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="menu-container">
+    <header>
+        <h1 class="logo-main">RESTAURANT BOG</h1>
+        <div class="location-tag">YOPOUGON</div>
+    </header>
+
+    <section>
+        <h2 class="section-title">Nos Poissons & Fruit de mer</h2>
+        <p class="section-subtitle">(Grillade et plancha)</p>
+        <ul class="item-list">
+            <li class="menu-item"><div class="item-header"><span>Brochette filet de boeuf</span><span class="dots-separator"></span><span class="price-standard">7.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Brochette de gambas à la plancha</span><span class="dots-separator"></span><span class="price-standard">12.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Brochette de crevette</span><span class="dots-separator"></span><span class="price-standard">7.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Brochette d'Escargot</span><span class="dots-separator"></span><span class="price-standard">8.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Brochette mixte</span><span class="dots-separator"></span><span class="price-standard">12.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Langouste à la plancha</span><span class="dots-separator"></span><span class="price-standard">15.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Gambas aux légumes/Riz cantonnais</span><span class="dots-separator"></span><span class="price-standard">15.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Machoiron braisé à l'ivoirienne</span><span class="dots-separator"></span><span class="price-standard">10.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Carpe braisé</span><span class="dots-separator"></span><span class="price-standard">6.000f/8.000f/10.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Sole braisé</span><span class="item-dots"></span><span class="price-standard">10.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Escargot sauté</span><span class="dots-separator"></span><span class="price-standard">8.000f</span></div></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 class="section-title">Nos Viandes et Volailles</h2>
+        <p class="section-subtitle">(Grillade et plancha)</p>
+        <ul class="item-list">
+            <li class="menu-item"><div class="item-header"><span>Poulet grillé à l'Ivoirienne</span><span class="dots-separator"></span><span class="price-standard">5.000f/8.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Poulet rotis de Dubaï</span><span class="dots-separator"></span><span class="price-standard">4.000f/8.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Poulet rotis</span><span class="dots-separator"></span><span class="price-standard">4.000f/7.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Poulet pané</span><span class="dots-separator"></span><span class="price-standard">5.000f/8.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Poulet braisé</span><span class="dots-separator"></span><span class="price-standard">5.000f/8.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Steak a la crème fraiche</span><span class="dots-separator"></span><span class="price-standard">10.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Escalope de poulet à la sauce crème</span><span class="dots-separator"></span><span class="price-standard">10.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Choukouya de Mouton</span><span class="dots-separator"></span><span class="price-standard">8.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Cabri sauté</span><span class="dots-separator"></span><span class="price-standard">7.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Brochette de poulet à la plancha</span><span class="dots-separator"></span><span class="price-standard">6.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Canard braisé</span><span class="dots-separator"></span><span class="price-standard">10.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Pintade braisé</span><span class="dots-separator"></span><span class="price-standard">12.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Lapin à la crème</span><span class="dots-separator"></span><span class="price-standard">10.000f</span></div></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 class="section-title">Nos PLATEAUX</h2>
+        <p class="section-subtitle">(Grillade et plancha)</p>
+        <ul class="item-list">
+            <li class="menu-item">
+                <div class="item-header"><span>Plateau Familiale</span><span class="dots-separator"></span><span class="price-highlight">60.000f</span></div>
+                <div class="item-description">(Gambas - Langouste - Poulet - Poisson - Calamar - Brochette de boeuf)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Mini Plateau Familiale</span><span class="dots-separator"></span><span class="price-highlight">30.000f</span></div>
+                <div class="item-description">(Gambas - Poulet - Poisson - Calamar - Brochette de boeuf)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Plateau du Chef</span><span class="dots-separator"></span><span class="price-highlight">60.000f</span></div>
+                <div class="item-description">(Steak - Poulet - Gambas - Escargot - Crabes - Poisson - Calamar - Brochette de poulet)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Mini Plateau du Chef</span><span class="dots-separator"></span><span class="price-highlight">35.000f</span></div>
+                <div class="item-description">(Steak - Poulet - Gambas - Escargot - Crabes - Poisson - Calamar - Brochette de poulet)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Riz gras au moton</span><span class="dots-separator"></span><span class="price-highlight">12.000f</span></div>
+                <div class="extra-info"><span>1kg + mouton</span><span>4 à 5Pers</span></div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Riz au soumara</span><span class="dots-separator"></span><span class="price-highlight">10.000f</span></div>
+                <div class="extra-info"><span>1kg + poulet</span><span>4 à 5pers</span></div>
+            </li>
+            <li class="menu-item"><div class="item-header"><span>Riz cantoné au poulet</span><span class="dots-separator"></span><span class="price-highlight">5.000f</span></div></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 class="section-title">Nos Pattes</h2>
+        <ul class="item-list">
+            <li class="menu-item">
+                <div class="item-header"><span>Spaghettis bolognaise</span><span class="dots-separator"></span><span class="price-standard">5.000f</span></div>
+                <div class="item-description">(Sauce tomate, viande hachée, carotte)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Tagliatelles au blans de plet et champig</span><span class="dots-separator"></span><span class="price-standard">10.000f</span></div>
+                <div class="item-description">(Sauce Crémière, blanc de poulet, champignon)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Tagliatelles au fruits de mer</span><span class="dots-separator"></span><span class="price-standard">15.000f</span></div>
+                <div class="item-description">(Sauce tomate, Langouste/Calamar, Sauce crémière)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Tagliatelles au Steak</span><span class="dots-separator"></span><span class="price-standard">12.000f</span></div>
+                <div class="item-description">(Steak, sauce crémière, sauce tomate)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Tagliatelles simple</span><span class="dots-separator"></span><span class="price-standard">3.000f</span></div>
+                <div class="item-description">(Sauce crémière)</div>
+            </li>
+        </ul>
+
+        <h2 class="section-title" style="margin-top: 40px;">Nos Pizzas</h2>
+        <div class="pizza-header">
+            <span class="pizza-size-label">PETIT</span><span class="pizza-size-label">MOYENNE</span><span class="pizza-size-label">GRANDE</span>
+        </div>
+        <ul class="item-list">
+            <li class="menu-item">
+                <div class="item-header"><span>Pizza royale Oeuf</span><span class="dots-separator"></span><span class="price-standard">4.500f / 6.000f / 8.000f</span></div>
+                <div class="item-description">(Sauce tomate, viande hachée, Olive fromage)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Pizza royale</span><span class="dots-separator"></span><span class="price-standard">4.000f / 5.000f / 7.000f</span></div>
+                <div class="item-description">(Sauce tomate, jambon, olive, champignon, fromage)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Pizza au poulet</span><span class="dots-separator"></span><span class="price-standard">5.000f / 7.000f / 9.000f</span></div>
+                <div class="item-description">(Sauce tomate, blanc de poulet, champignon, fromage poivron tomate fraiche)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Pizza bolognaise</span><span class="dots-separator"></span><span class="price-standard">5.000f / 7.000f / 8.000f</span></div>
+                <div class="item-description">(Sauce tomate, viande bolognaise, fromage)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Reine</span><span class="dots-separator"></span><span class="price-standard">4.000f / 5.000f / 7.000f</span></div>
+                <div class="item-description">(Sauce tomate, fromage, olive, champignon)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Marguerite</span><span class="dots-separator"></span><span class="price-standard">4.000f / 5.000f / 7.000f</span></div>
+                <div class="item-description">(Sauce tomate, fromage, olive noir)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Végétarienne</span><span class="dots-separator"></span><span class="price-standard">4.000f / 5.000f / 7.000f</span></div>
+                <div class="item-description">(Oignon, Sauce tomate, fromage, champignon, poivron, olive, tomate fraiche)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Jambon de boeuf</span><span class="dots-separator"></span><span class="price-standard">4.000f / 6.000f / 8.000f</span></div>
+                <div class="item-description">(Jambon, sauce tomate, fromage)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Thon</span><span class="dots-separator"></span><span class="price-standard">5.000f / 7.000f / 9.000f</span></div>
+                <div class="item-description">(Thon, fromage, sauce tomate, olive, champignon, mais doux)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>4 Saisons</span><span class="dots-separator"></span><span class="price-standard">5.000f / 7.000f / 9.000f</span></div>
+                <div class="item-description">(Sauce tomate, poulet, viande hachée, fromage, champignon)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Fruit de mer</span><span class="dots-separator"></span><span class="price-standard">6.000f / 8.000f / 10.000f</span></div>
+                <div class="item-description">(Crevette, calamar, crème fraiche, fromage, thon, sauce tomate)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Crémière</span><span class="dots-separator"></span><span class="price-standard">5.000f / 7.000f / 9.000f</span></div>
+                <div class="item-description">(Crème fraiche, fromage, jambon, champignon)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Mexicaine</span><span class="dots-separator"></span><span class="price-standard">5.000f / 7.000f / 9.000f</span></div>
+                <div class="item-description">(Sauce tomate, viande hachée, champignon, fromage, poivron, mais doux)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Calabraise</span><span class="dots-separator"></span><span class="price-standard">5.000f / 7.000f / 9.000f</span></div>
+                <div class="item-description">(Sauce tomate, champignon, Thon, saussice, poulet, fromage, crème fraiche)</div>
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 class="section-title">Nos Chawarmas</h2>
+        <ul class="item-list">
+            <li class="menu-item"><div class="item-header"><span>Assiette Chawarmas</span><span class="dots-separator"></span><span class="price-standard">5.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Poulet</span><span class="dots-separator"></span><span class="price-standard">2.500f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Melange</span><span class="dots-separator"></span><span class="price-standard">2.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Viande</span><span class="dots-separator"></span><span class="price-standard">2.000f</span></div></li>
+        </ul>
+
+        <h2 class="section-title" style="margin-top: 40px;">Nos Hamburgers</h2>
+        <ul class="item-list">
+            <li class="menu-item"><div class="item-header"><span>Hamburger</span><span class="dots-separator"></span><span class="price-standard">2.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Cheese burger</span><span class="dots-separator"></span><span class="price-standard">4.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Assiette burger double</span><span class="dots-separator"></span><span class="price-standard">6.000f</span></div></li>
+        </ul>
+
+        <h2 class="section-title" style="margin-top: 40px;">Nos Desserts</h2>
+        <ul class="item-list">
+            <li class="menu-item"><div class="item-header"><span>1 Boule de glace</span><span class="dots-separator"></span><span class="price-standard">500f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>2 Boule de glace</span><span class="dots-separator"></span><span class="price-standard">1.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Coupe de glace Royale</span><span class="dots-separator"></span><span class="price-standard">4.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Gâteau Moka</span><span class="dots-separator"></span><span class="price-standard">1.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Crêpe soldat de vanille au chocolat</span><span class="dots-separator"></span><span class="price-standard">4.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Crêpe au nutella</span><span class="dots-separator"></span><span class="price-standard">5.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Salade de fruit au yaourt</span><span class="dots-separator"></span><span class="price-standard">5.000f</span></div></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 class="section-title">Nos Soupes</h2>
+        <ul class="item-list">
+            <li class="menu-item"><div class="item-header"><span>Soupe royale</span><span class="dots-separator"></span><span class="price-standard">10.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Soupe de Saint pierre</span><span class="dots-separator"></span><span class="price-standard">10.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Marmite du pêcheur</span><span class="dots-separator"></span><span class="price-standard">12.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Soupe de Machoirons</span><span class="dots-separator"></span><span class="price-standard">10.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Soupe de Mouton</span><span class="dots-separator"></span><span class="price-standard">8.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Soupe de Cabri</span><span class="dots-separator"></span><span class="price-standard">7.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Soupe de pondeuse (entier)</span><span class="dots-separator"></span><span class="price-standard">10.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Kédjénou poulet (entier)</span><span class="dots-separator"></span><span class="price-standard">8.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Kédjénou de pintade</span><span class="dots-separator"></span><span class="price-standard">12.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Soupe de carpe</span><span class="dots-separator"></span><span class="price-standard">7.000f</span></div></li>
+        </ul>
+
+        <h2 class="section-title" style="margin-top: 40px;">Garnitures</h2>
+        <ul class="item-list">
+            <li class="menu-item"><div class="item-header"><span class="uppercase">Riz blanc</span><span class="dots-separator"></span><span class="price-standard">1.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Attiéké/Attiéké huillée</span><span class="dots-separator"></span><span class="price-standard">1.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Alloco</span><span class="dots-separator"></span><span class="price-standard">1.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Frite de pomme de terre</span><span class="dots-separator"></span><span class="price-standard">1.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Pomme de terre sautée</span><span class="dots-separator"></span><span class="price-standard">2.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Légumes sautés</span><span class="dots-separator"></span><span class="price-standard">2.000f</span></div></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 class="section-title">Nos Sodas</h2>
+        <ul class="item-list">
+            <li class="menu-item"><div class="item-header"><span>Champagne non alcoolisé</span><span class="dots-separator"></span><span class="price-highlight">5.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Orangina</span><span class="dots-separator"></span><span class="price-highlight">1.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Coca</span><span class="dots-separator"></span><span class="price-highlight">1.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Youki cocktail</span><span class="dots-separator"></span><span class="price-highlight">1.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Sprit</span><span class="dots-separator"></span><span class="price-highlight">1.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Max fly energy</span><span class="dots-separator"></span><span class="price-highlight">1.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Cody's energy</span><span class="dots-separator"></span><span class="price-highlight">1.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Eau minérale</span><span class="dots-separator"></span><span class="price-highlight">1.000f</span></div></li>
+        </ul>
+
+        <h2 class="section-title" style="margin-top: 40px;">Nos Boissons Chaudes</h2>
+        <ul class="item-list">
+            <li class="menu-item"><div class="item-header"><span>Thé Arabe (souleyman)</span><span class="dots-separator"></span><span class="price-highlight">2.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Thé royal</span><span class="dots-separator"></span><span class="price-highlight">2.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Chocolat chaud</span><span class="dots-separator"></span><span class="price-highlight">3.000f</span></div></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 class="section-title">Nos Cocktails</h2>
+        <ul class="item-list">
+            <li class="menu-item">
+                <div class="item-header"><span>Cocktail Le Bog</span><span class="dots-separator"></span><span class="price-highlight">4.000f</span></div>
+                <div class="item-description">(Jus de passion, Purée de mandarine, Citron, Jus d'orange, Lait de coco, Sirop de fraise, Sirop de chewing gum)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Création du Chef</span><span class="dots-separator"></span><span class="price-highlight">5.000f</span></div>
+                <div class="item-description">(Cocktail fait maison)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>La Skinny</span><span class="dots-separator"></span><span class="price-highlight">3.000f</span></div>
+                <div class="item-description">(Jus de passion, Jus de pomme, Purée de passion, Sirop de grenadine, Sirop de pêche)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Caprice de Clara</span><span class="dots-separator"></span><span class="price-highlight">4.000f</span></div>
+                <div class="item-description">(Jus de mangue, Jus de Goyave, Sirop de Framboise, Sirop de Pastèque)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Bora bora</span><span class="dots-separator"></span><span class="price-highlight">3.000f</span></div>
+                <div class="item-description">(Jus d'ananas Jus de passion Jus de citron, Sirop de grenadin)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Délice fruité</span><span class="dots-separator"></span><span class="price-highlight">4.000f</span></div>
+                <div class="item-description">(Jus d'Anana, Lait, Quartier de Pomme, Purée de Fraise, Sirop Caramel)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Petit et frais</span><span class="dots-separator"></span><span class="price-highlight">3.000f</span></div>
+                <div class="item-description">(Jus d'ananas jus de citron sirop de menthe)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Virgin mojito</span><span class="dots-separator"></span><span class="price-highlight">3.000f</span></div>
+                <div class="item-description">(Feuille de menthe, citron sucre en poudre, Eau gazeuse)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Mojito Mixte</span><span class="dots-separator"></span><span class="price-highlight">3.000f</span></div>
+                <div class="item-description">(Bissap, Passion, fraise)</div>
+            </li>
+            <li class="menu-item">
+                <div class="item-header"><span>Pina Colada</span><span class="dots-separator"></span><span class="price-highlight">3.000f</span></div>
+                <div class="item-description">(Jus d'Ananas, Purée de coco, Sirop de Canne, Crème fraîche)</div>
+            </li>
+        </ul>
+
+        <h2 class="section-title" style="margin-top: 40px;">Nos Milk Shakes</h2>
+        <ul class="item-list">
+            <li class="menu-item"><div class="item-header"><span>Milk shake au Nutella</span><span class="dots-separator"></span><span class="price-highlight">4.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Milk shake à l'oreo</span><span class="dots-separator"></span><span class="price-highlight">4.000f</span></div></li>
+        </ul>
+
+        <h2 class="section-title" style="margin-top: 40px;">Nos Jus Natures</h2>
+        <ul class="item-list">
+            <li class="menu-item"><div class="item-header"><span>Orange</span><span class="dots-separator"></span><span class="price-highlight">3.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Passion</span><span class="dots-separator"></span><span class="price-highlight">4.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Ananas</span><span class="dots-separator"></span><span class="price-highlight">3.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Cocktail naturel</span><span class="dots-separator"></span><span class="price-highlight">5.000f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Jus de Bissap naturel</span><span class="dots-separator"></span><span class="price-highlight">1.500f</span></div></li>
+            <li class="menu-item"><div class="item-header"><span>Jus de Gingembre naturel</span><span class="dots-separator"></span><span class="price-highlight">1.500f</span></div></li>
+        </ul>
+    </section>
+
+</div>
+
+</body>
+</html>
